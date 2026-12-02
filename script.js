@@ -1,1 +1,28 @@
-const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});document.querySelectorAll('.nav a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+
+const menuToggle = document.getElementById('menu-toggle');
+const navMenu = document.getElementById('nav-menu');
+
+// Mobile navigation
+menuToggle.addEventListener('click', () => {
+
+    const isOpen = navMenu.classList.toggle('active');
+
+    menuToggle.setAttribute('aria-expanded', isOpen);
+
+});
+
+// Close navigation after selecting a link
+document.querySelectorAll('#nav-menu a').forEach(link => {
+
+    link.addEventListener('click', () => {
+
+        navMenu.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+
+    });
+
+});
+
+// Current year
+document.getElementById('year').textContent =
+    new Date().getFullYear();
