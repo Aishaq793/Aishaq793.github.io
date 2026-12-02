@@ -1,129 +1,285 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Adnan Ishaq — Electrical Engineering graduate interested in AI, automation, robotics and embedded systems.">
-  <meta name="theme-color" content="#0b1220">
-  <title>Adnan Ishaq | Electrical Engineer & AI Enthusiast</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Adnan Ishaq - Electrical Engineer, AI and Automation enthusiast. Explore my projects, skills and certifications.">
+
+    <title>Adnan Ishaq | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header">
-    <a class="brand" href="#home">AI<span>.</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-      <a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact ↗</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
-        <p class="intro-label">HELLO, I'M</p>
-        <h1>Adnan <span>Ishaq</span></h1>
-        <h2>Electrical Engineering Graduate <em>·</em> AI & Automation Enthusiast</h2>
-        <p class="hero-text">I’m interested in building practical technology at the intersection of electrical engineering, intelligent systems, robotics and automation. I enjoy learning, solving technical problems and turning ideas into working projects.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-secondary" href="assets/Adnan_Ishaq_CV.pdf" download>Download CV <span>↓</span></a>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">AI<span>.</span></a>
+
+            <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
         </div>
-        <div class="social-links">
-          <a href="	https://linkedin.com/in/adnan-ishaq-453526246" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="https://github.com/Aishaq793" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="mailto:adnanishaq783@gmail.com">Email ↗</a>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Adnan <span>Ishaq</span></h1>
+
+            <h2>Electrical Engineer | AI & Automation Enthusiast</h2>
+
+            <p class="hero-description">
+                A motivated Electrical Engineering graduate interested
+                in Artificial Intelligence, Machine Learning, Robotics,
+                Automation and innovative engineering solutions.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn primary">
+                    Explore My Work
+                </a>
+
+                <!-- CORRECTED CV FILE PATH -->
+                <a href="assets/Adnan_Ishaq_CV.pdf"
+                   class="btn secondary"
+                   download="Adnan_Ishaq_CV.pdf">
+
+                    Download CV
+
+                </a>
+
+            </div>
+
         </div>
-      </div>
-      <div class="hero-visual">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        
-<div class="profile-placeholder">
-  <img src="assets/profile.jpg" alt="Adnan Ishaq" class="profile-photo">
-</div>
 
-        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span> Engineering</div>
-        <div class="floating-chip chip-bottom"><span class="chip-icon">✳</span> Innovation</div>
-        <div class="visual-glow"></div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
 
-    <section class="section section-block" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span>Practical engineering.</span></h2></div>
-      <div class="about-grid">
-        <p class="about-lead">I am a BS Electrical Engineering graduate from the National University of Sciences and Technology (NUST), Pakistan, with interests spanning intelligent systems, automation, electronics and applied machine learning.</p>
-        <div class="about-detail">
-          <p>My academic and project experience has given me exposure to circuit design, embedded systems, signal processing, control systems and machine learning. I am particularly interested in applying these foundations to real-world engineering challenges.</p>
-          <p>I value continuous learning, teamwork and hands-on problem solving, and I am keen to contribute to engineering teams working on useful technologies.</p>
-          <div class="fact-row"><div><strong>NUST</strong><span>University</span></div><div><strong>Electrical</strong><span>Engineering</span></div><div><strong>Pakistan</strong><span>Based in</span></div></div>
+        <!-- CORRECTED PROFILE PHOTO PATH -->
+        <div class="hero-image">
+
+            <img
+                src="assets/profile.jpg"
+                alt="Adnan Ishaq"
+                class="profile-photo">
+
         </div>
-      </div>
+
     </section>
 
-    <section class="section section-block" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & <span>interests.</span></h2><p class="section-subtitle">A growing toolkit across software and core engineering disciplines.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming & Data</h3><div class="tags"><span>Python</span><span>C++</span><span>Machine Learning</span><span>Data Analysis</span></div></article>
-        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Robotics & Automation</h3><div class="tags"><span>ROS Melodic</span><span>Ubuntu</span><span>Path Planning</span><span>Control Systems</span></div></article>
-        <article class="skill-card"><div class="skill-icon">⌗</div><h3>Electrical & Electronics</h3><div class="tags"><span>Circuit Analysis</span><span>Power Electronics</span><span>Embedded Systems</span><span>Instrumentation</span></div></article>
-        <article class="skill-card"><div class="skill-icon">◈</div><h3>Engineering Foundations</h3><div class="tags"><span>Signals & Systems</span><span>DSP</span><span>Digital Communication</span><span>MATLAB</span></div></article>
-      </div>
-      <p class="small-note">Please edit this list to include only tools and skills you can confidently discuss in an interview.</p>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h2>About <span>Me</span></h2>
+
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                I am a BS Electrical Engineering graduate from
+                NUST College of Electrical and Mechanical Engineering.
+                My academic background has developed my interest in
+                electrical systems, electronics, programming and
+                emerging technologies.
+            </p>
+
+            <p>
+                I am particularly interested in Artificial Intelligence,
+                Machine Learning, Robotics and Automation. I enjoy
+                developing practical engineering projects and learning
+                technologies that solve real-world problems.
+            </p>
+
+        </div>
+
     </section>
 
-    <section class="section section-block" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects that turn<br><span>ideas into reality.</span></h2></div>
-      <div class="project-list">
-        <article class="project-card featured">
-          <div class="project-number">01</div><div class="project-content"><p class="project-type">FINAL YEAR PROJECT · ROBOTICS</p><h3>Autonomous Surface Disinfection Robot</h3>
-            <p>A mobile robot concept for indoor surface disinfection, combining mapping, coverage planning and autonomous motion control. The project uses Jetson Nano, ROS Melodic, 2D LiDAR and Gmapping, with Boustrophedon Cell Decomposition for coverage planning.</p>
-            <div class="tags"><span>ROS</span><span>Jetson Nano</span><span>Gmapping</span><span>LiDAR</span><span>Path Planning</span></div>
-            <a class="text-link" href="mailto:adnanishaq783@gmail.com?subject=Autonomous%20Disinfection%20Robot">Ask about this project ↗</a>
-          </div><div class="project-art robot-art"><div class="radar"><i></i><i></i><i></i><b>BOT</b></div><span class="art-caption">AUTONOMOUS SYSTEMS</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">02</div><div class="project-content"><p class="project-type">MACHINE LEARNING</p><h3>Mental Health Condition Identification</h3>
-            <p>An academic machine-learning project exploring classification algorithms for identifying patterns associated with mental health conditions. Add your dataset, algorithms, evaluation results and repository link before publishing.</p>
-            <div class="tags"><span>Machine Learning</span><span>Python</span><span>Classification</span></div>
-          </div><div class="project-art ml-art"><div class="nodes">◉ ─ ◉<br>│ ╲ │<br>◉ ─ ◉</div><span class="art-caption">APPLIED MACHINE LEARNING</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">03</div><div class="project-content"><p class="project-type">ELECTRONICS · POWER</p><h3>DC–DC Buck Converter</h3>
-            <p>A power-electronics project focused on step-down DC conversion and regulated output. Add your circuit diagram, component ratings, control approach and measured results.</p>
-            <div class="tags"><span>Power Electronics</span><span>DC–DC Conversion</span><span>Control</span></div>
-          </div><div class="project-art circuit-art"><div class="circuit-line">＋ ━━━ ◇ ━━━ ⏚</div><span class="art-caption">POWER CONVERSION</span></div>
-        </article>
-      </div>
-      <p class="small-note">Add project photos, demo videos, GitHub repositories and verified results when available. Do not publish confidential or sensitive project information.</p>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section alternate">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">MY EXPERTISE</p>
+
+            <h2>Technical <span>Skills</span></h2>
+
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python, C++</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>AI & Machine Learning</h3>
+                <p>Machine Learning, Data Analysis, Model Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Electrical Engineering</h3>
+                <p>Circuit Analysis, Electronics, Power Systems</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Robotics & Automation</h3>
+                <p>ROS, Arduino, Control Systems, Robotics</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Engineering Tools</h3>
+                <p>MATLAB, Simulink, Proteus, VS Code</p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="section section-block" id="experience">
-      <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Learning through <span>hands-on work.</span></h2></div>
-      <div class="timeline">
-        <div class="timeline-item"><div class="timeline-marker"></div><div><p class="project-type">INTERNSHIP · 8 WEEKS</p><h3>National Institute of Electronics (NIE)</h3><h4>SMT Production / Training Lab (SMTPL)</h4><p>Gained exposure to surface-mount technology processes and SMT production equipment, including Tunaco, Paraquda, Cobra, Oven and Scorpion. Add your exact responsibilities and practical tasks here.</p></div></div>
-      </div>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">MY WORK</p>
+
+            <h2>Featured <span>Projects</span></h2>
+
+            <p>Engineering and technology projects.</p>
+
+        </div>
+
+        <div id="projects-container" class="projects-grid">
+
+            <p>Loading projects...</p>
+
+        </div>
+
     </section>
 
-    <section class="section section-block" id="education">
-      <div class="section-heading"><p class="eyebrow">05 / EDUCATION & LEARNING</p><h2>Building a strong <span>foundation.</span></h2></div>
-      <div class="education-card"><div class="edu-year">UNDERGRADUATE</div><div><h3>BS Electrical Engineering</h3><p>National University of Sciences and Technology (NUST), Pakistan</p><span class="edu-note">Add your college/campus name and graduation year if you wish.</span></div><div class="edu-symbol">✳</div></div>
-      <div class="education-card"><div class="edu-year">CONTINUOUS LEARNING</div><div><h3>Professional Courses & Certifications</h3><p>Add your completed Coursera courses, certificates, PLC training and other relevant credentials.</p><span class="edu-note">Include certificate title, provider, completion date and credential link.</span></div><div class="edu-symbol">↗</div></div>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section alternate">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">ACHIEVEMENTS</p>
+
+            <h2>My <span>Certificates</span></h2>
+
+            <p>Professional courses and certifications.</p>
+
+        </div>
+
+        <div id="certificates-container" class="certificates-grid">
+
+            <p>Loading certificates...</p>
+
+        </div>
+
     </section>
 
-    <section class="section contact-section" id="contact">
-      <p class="eyebrow">06 / GET IN TOUCH</p><h2>Have a project or<br><span>opportunity in mind?</span></h2>
-      <p class="contact-copy">I’m open to connecting with people and teams working across electrical engineering, AI, robotics and automation.</p>
-      <a class="button button-primary" href="mailto:adnanishaq783@gmail.com">Let's talk <span>↗</span></a>
-      <div class="contact-details"><span>adnanishaq783@gmail.com</span><span>Pakistan</span></div>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>Contact <span>Me</span></h2>
+
+        </div>
+
+        <div class="contact-content">
+
+            <p>
+                I am open to professional opportunities,
+                collaborations and engineering projects.
+            </p>
+
+            <!-- PROFESSIONAL EMAIL -->
+            <a href="mailto:adnanishaq783@gmail.com"
+               class="contact-link">
+
+                adnanishaq783@gmail.com
+
+            </a>
+
+
+            <!-- LINKEDIN -->
+            <a href="https://linkedin.com/in/adnan-ishaq-453526246"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+
+                LinkedIn Profile
+
+            </a>
+
+
+            <!-- GITHUB -->
+            <a href="https://github.com/Aishaq793"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+
+                GitHub Profile
+
+            </a>
+
+        </div>
+
     </section>
-  </main>
-  <footer><a class="brand" href="#home">AI<span>.</span></a><p>Designed & built with purpose by Adnan Ishaq.</p><a href="#home">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> Adnan Ishaq.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <!-- SUPABASE PROJECTS AND CERTIFICATES -->
+    <script type="module" src="portfolio.js"></script>
+
 </body>
 </html>
